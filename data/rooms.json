@@ -1,0 +1,29 @@
+[
+  {
+    "id": "std",
+    "name": "Standard Room",
+    "price": 1500,
+    "description": "Comfortable non-AC room with basic amenities.",
+    "image": "https://placehold.co/400x300/800000/FFF?text=Standard",
+    "kitchenAvailable": true,
+    "kitchenPrice": 300
+  },
+  {
+    "id": "dlx",
+    "name": "Deluxe Room",
+    "price": 2500,
+    "description": "Spacious AC room with TV and complimentary breakfast.",
+    "image": "https://placehold.co/400x300/800000/FFF?text=Deluxe",
+    "kitchenAvailable": true,
+    "kitchenPrice": 500
+  },
+  {
+    "id": "suite",
+    "name": "Suite",
+    "price": 4000,
+    "description": "Luxury suite with living area and premium view.",
+    "image": "https://placehold.co/400x300/800000/FFF?text=Suite",
+    "kitchenAvailable": true,
+    "kitchenPrice": 1000
+  }
+]
